@@ -1,0 +1,504 @@
+body {
+  background-color: black;
+  color: white;
+}
+a {
+  color: white;
+}
+
+.spotify-logo img {
+  width: 118px;
+  cursor: pointer;
+}
+
+nav {
+  padding: 0 32px;
+  display: flex;
+  justify-content: space-around;
+  margin: 2rem;
+}
+
+.login a {
+  text-decoration: none;
+  margin: 0 2rem;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.login a:hover {
+  color: #1ed760;
+}
+
+.start {
+  height: 480px;
+  background-image: url(https://wwwmarketing.scdn.co/static/images/premium/desktop-hero-ltr.png),
+    linear-gradient(
+      0deg,
+      rgba(255, 210, 215, 0) 70%,
+      rgba(255, 210, 215, 1) 100%
+    );
+  background-size: auto;
+  background-position: right;
+  background-repeat: no-repeat;
+}
+
+.start-1 {
+  font-size: 40px;
+  letter-spacing: -0.015em;
+  font-weight: 900;
+  margin-left: 200px;
+  padding-top: 70px;
+  margin-bottom: 16px;
+  width: 50vh;
+}
+
+.start-2 {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: normal;
+  line-height: 24px;
+  margin-left: 200px;
+}
+
+.start-3 {
+  margin: 35px 200px 28px;
+  display: flex;
+  gap: 16px;
+}
+
+.start-3-button1 {
+  cursor: pointer;
+  border-radius: 40px;
+  padding: 16px 32px;
+  background-color: #ffd2d7;
+  font-weight: 700;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+.start-3-button1:hover {
+  background-color: #ffebee;
+  transform: scale(1.06);
+}
+.start-3-button2:hover {
+  transform: scale(1.06);
+}
+
+.start-3-button2 {
+  cursor: pointer;
+  padding: 8px 32px;
+  border: 1px solid rgb(127, 127, 127);
+  background-color: black;
+  color: white;
+  border-width: 1px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+.start-4 {
+  margin-left: 200px;
+  height: 30px;
+  font-size: 11px;
+  width: 339px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  margin: 182.5px;
+}
+
+.different {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.different-1 {
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  line-height: 46px;
+  position: relative;
+  bottom: 100px;
+}
+
+.different-2 {
+  font-size: 24px;
+  line-height: 30px;
+  margin-top: 15px;
+  position: relative;
+  bottom: 100px;
+}
+
+tr {
+  border-bottom: 1px solid white;
+}
+table {
+  border-collapse: collapse;
+}
+td {
+  padding: 20px 10px;
+}
+
+th {
+  padding: 20px 10px;
+  position: relative;
+  right: 50px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.font-size {
+  font-size: 30px;
+}
+
+.bene {
+  text-decoration: underline;
+  text-decoration-style: dashed;
+  text-underline-offset: 6px;
+}
+
+.Reasonable-rate-plan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.Reasonable-rate-plan-1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.Reasonable-rate-plan-2 {
+  font-size: 16px;
+  width: 35vw;
+  font-family: sans-serif;
+}
+
+.Reasonable-rate-plan-img {
+  display: flex;
+  justify-content: center;
+  height: 40px;
+  gap: 12px;
+  margin: 20px;
+}
+
+.Reasonable-rate-plan-message {
+  text-decoration: underline;
+  display: flex;
+  justify-content: center;
+}
+
+.hidden-image {
+  display: none;
+  background-color: white;
+  border-radius: 8px;
+  padding: 8px 4px;
+  width: 350px;
+  height: auto;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.card-box:hover .hidden-image {
+  display: flex; /* 호버 시 보이기 */
+}
+
+.hidden-image img {
+  height: 32px; /* 이미지 높이를 통일 */
+  width: 70px;
+  margin: 10px;
+}
+
+.benefits {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.benefits-1 {
+  font-size: 32px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.benefits-2 li::before {
+  content: "✓ ";
+}
+
+.benefits-2 li {
+  list-style-type: none;
+}
+
+.price {
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: nowrap;
+}
+
+.card-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #2a2a2a;
+  padding: 24px;
+  border-radius: 12px;
+  width: 300px;
+  margin-bottom: 32px; /* 카드들 간의 간격 */
+  padding-top: 60px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  gap: 12px;
+  overflow: hidden;
+  color: white;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid gray;
+}
+.card-banner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #ffd2d7;
+  color: black;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-bottom-right-radius: 8px;
+  font-size: 16px;
+}
+
+.icon {
+  font-size: 24px;
+}
+
+.word {
+  font-size: 32px;
+  color: rgb(255, 210, 215);
+  font-weight: bold;
+  line-height: 145%;
+  height: 100%;
+}
+
+.word2 {
+  font-size: 32px;
+  color: rgb(255, 200, 98);
+  font-weight: bold;
+  line-height: 145%;
+  height: 100%;
+}
+
+.word3 {
+  font-size: 32px;
+  color: rgb(207, 245, 106);
+  font-weight: bold;
+  line-height: 145%;
+  height: 100%;
+}
+
+.sub-message {
+  margin: 4px 0px 0px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.sub-sub-message {
+  margin: 0px;
+  font-size: 14px;
+  font-weight: 400;
+  color: rgb(167, 167, 167);
+}
+
+.description {
+  font-size: 16px;
+  line-height: 22px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.description1 {
+  font-size: 16px;
+  line-height: 22px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 20px;
+}
+
+.description2 {
+  font-size: 16px;
+  line-height: 22px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.charge-button1 {
+  background-color: rgb(255, 210, 215);
+  width: auto;
+  height: 47px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.charge-button2 {
+  background-color: rgb(255, 200, 98);
+  width: auto;
+  height: 47px;
+  border-radius: 30px;
+  position: relative;
+  bottom: 5px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.charge-button3 {
+  background-color: rgb(207, 245, 106);
+  width: auto;
+  height: 47px;
+  border-radius: 30px;
+  position: relative;
+  bottom: 25px;
+  font-size: 16px;
+  font-weight: 700;
+}
+.charge-button1:hover {
+  transform: scale(1.07);
+}
+.charge-button2:hover {
+  transform: scale(1.07);
+}
+.charge-button3:hover {
+  transform: scale(1.07);
+}
+
+.clause {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  color: #a7a7a7;
+}
+
+.clause a {
+  color: #a7a7a7;
+}
+
+.qna {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.qna1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.qna3 {
+  margin-top: 20px;
+}
+.qna3 a {
+  display: inline-block;
+}
+
+.qna3 a:hover {
+  transform: scale(1.06);
+  color: #fff;
+  font-weight: bold;
+}
+
+.faq {
+  width: auto;
+  margin: 50px auto;
+}
+
+.faq-question {
+  background-color: transparent;
+  color: white;
+  font-weight: bold;
+  border: none;
+  width: 100%;
+  padding: 16px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 18px;
+  border-bottom: 1px solid gray;
+}
+
+.faq-question:hover {
+  background-color: #333;
+}
+
+.faq-answer {
+  padding: 0 16px 16px 16px;
+  color: #ddd;
+  display: none;
+  font-size: 16px;
+  background-color: #1a1a1a;
+}
+
+footer {
+  display: flex;
+  border-top: 1px solid gray;
+  padding: 80px 100px 50px;
+}
+.footer-first-section {
+  display: flex;
+  gap: 30px;
+  margin: 0 30px;
+}
+
+.up {
+  position: relative;
+  bottom: 10px;
+}
+
+.title {
+  color: #919496;
+  font-size: 12px;
+  margin: 0 20px 20px;
+}
+
+.last {
+  font-size: 16px;
+  margin: 0 20px 20px;
+  width: 110px;
+}
+.site {
+  display: flex;
+  gap: 30px;
+  font-size: 50px;
+}
+
+.last-of-last {
+  padding: 80px 100px 50px;
+  font-size: 12px;
+  color: #919496;
+  display: flex;
+  gap: 25px;
+  justify-content: space-between;
+}
+
+.s2025 {
+  margin-top: 15px;
+}
+
+.last-of-last2 {
+  padding: 80px 100px 50px;
+  font-size: 12px;
+  color: #919496;
+  display: flex;
+  justify-content: center;
+}
